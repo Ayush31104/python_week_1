@@ -1,2 +1,3 @@
-Date,Category,Description,Amount
-2026-12-09,Food,Burger,150
+date,category,description,amount
+2026-12-11,Food,Burger,150.0
+2026-12-11,Grocery,Monthly Ration,3000.0
