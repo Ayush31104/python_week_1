@@ -1,0 +1,9 @@
+[
+    {
+        "student_id": "101",
+        "name": "Ayush",
+        "age": 18,
+        "course": "Science",
+        "marks": 98.0
+    }
+]
